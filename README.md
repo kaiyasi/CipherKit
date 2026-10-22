@@ -4,7 +4,7 @@
 
   **現代化的編碼/解碼工具套件 - CTF 競賽與密碼學學習的最佳夥伴**
 
-  [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+  [![License: KYL Open](https://img.shields.io/badge/License-KYL%20Open-blue.svg)](LICENSE)
   [![React](https://img.shields.io/badge/React-19.1.0-blue.svg)](https://reactjs.org/)
   [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-blue.svg)](https://www.typescriptlang.org/)
   [![Vite](https://img.shields.io/badge/Vite-6.3.5-purple.svg)](https://vitejs.dev/)
@@ -365,7 +365,7 @@ chore: 建構工具或依賴更新
 
 ## 📄 授權條款
 
-此專案採用 **MIT 授權條款** - 詳見 [LICENSE](LICENSE) 檔案
+此專案採用 **KYL Open 授權條款** - 詳見 [LICENSE](LICENSE) 檔案
 
 ---
 
@@ -415,3 +415,6 @@ chore: 建構工具或依賴更新
 [⬆ 回到頂部](#-cipherkit)
 
 </div>
+
+
+See [LICENSING.md](LICENSING.md) for license scope, third-party exceptions, and earlier-version notices.
