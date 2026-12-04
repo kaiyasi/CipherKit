@@ -1,6 +1,6 @@
 # Licensing
 
-From this revision onward, the copyright interests controlled by Kaiyasi / Zeng Eric / Serelix Studio in this project's first-party code are offered under the **KYL Open License, version 1.0**, in [LICENSE](LICENSE). This scope notice expressly applies that license to those files, except as stated below.
+From this revision onward, the copyright interests controlled by Kaiyasi / Zeng Eric / Serelix Studio in this project's first-party code are offered under the **Mozilla Public License Version 2.0 (MPL-2.0)**, in [LICENSE](LICENSE). This scope notice expressly applies that license to those files, except as stated below.
 
 Commercial use, sale, and internal business use are permitted. Distributed modifications of covered files must retain this license and include corresponding source.
 
@@ -8,7 +8,7 @@ Third-party dependencies, vendored code, assets, and contributions not controlle
 
 ## Specific exceptions
 
-Contributions by xzhiyouu remain under their original MIT license. The following current paths have history by that author and are excluded from this KYL relicensing (including any other third-party portions they contain):
+Contributions by xzhiyouu remain under their original MIT license. The following current paths have history by that author and are excluded from this license change (including any other third-party portions they contain):
 
 - `IDOR/app.py`
 - `IDOR/requirements.txt`
@@ -42,6 +42,9 @@ Contributions by xzhiyouu remain under their original MIT license. The following
 
 The previous revision was `48bc097c095065e25025d49bddb74c7ce420a445`. Rights already granted for earlier versions remain unchanged. Existing releases are not retroactively relicensed.
 
-Previous top-level license texts are retained under `licenses/legacy/` as historical and attribution records, and as applicable notices for any portions still under those licenses. Their presence does not offer new KYL-covered changes under the earlier terms.
+Previous top-level license texts are retained under `licenses/legacy/` as historical and attribution records, and as applicable notices for any portions still under those licenses. Their presence does not offer new MPL-covered changes under the earlier terms.
 
-This is a custom license. It has not been approved by OSI. It permits commercial use while retaining file-level source-sharing obligations.
+Project copyright notices
+
+- Copyright (c) 2025 kaiyasi
+- Copyright (c) 2026 Kaiyasi
